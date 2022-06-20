@@ -1,3 +1,3 @@
 ## Table of Contents
 
-- [Commands](https://www.google.com)
+- [Commands](https://github.com/kty990/HomiesBot/wiki/Commands)
