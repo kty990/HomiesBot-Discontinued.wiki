@@ -1,3 +1,3 @@
 ## Table of Contents
 
-_This will be added at a later date along with more wiki pages._
+- [Commands](https://www.google.com)
