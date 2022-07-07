@@ -53,7 +53,7 @@
 
 - join
 
-    Syntax: "//join"
+        Syntax: "//join"
 
     Aliases:
 
@@ -63,7 +63,7 @@
 
 - leave
 
-    Syntax: "//leave"
+        Syntax: "//leave"
 
     Aliases:
 
@@ -73,7 +73,7 @@
 
 - queue
 
-    Syntax: "//queue"
+        Syntax: "//queue"
 
     Aliases:
 
@@ -83,7 +83,7 @@
 
 - say
 
-    Syntax: "//say [message]"
+        Syntax: "//say [message]"
 
     _Note: If this command is used in an announcement channel, it will be published._
 
@@ -95,7 +95,7 @@
 
 - cmds
 
-    Syntax: "//cmds [page (optional)]"
+        Syntax: "//cmds [page (optional)]"
 
     Aliases:
 
@@ -105,7 +105,7 @@
 
 - aliases
 
-    Syntax: "//aliases [page (optional)]"
+        Syntax: "//aliases [page (optional)]"
 
     Aliases:
 
