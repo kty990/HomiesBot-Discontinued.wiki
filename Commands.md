@@ -1,34 +1,53 @@
 - play
 
-    Syntax: "//play [url/query]"
+        Syntax: "//play [url/query]"
 
     _Note: url must be a YouTube video URL. Playlist not yet supported._
+
+    Aliases:
+        
+        p, pl
 
 ***
 
 - skip
 
-    Syntax: "//skip"
+        Syntax: "//skip"
+
+    Aliases:
+
+        s
 
 ***
 
 
 - nowplaying
 
-    Syntax: "//skip"
+        Syntax: "//skip"
+
+    Aliases:
+
+        np
 
 ***
 
 
 - resume
 
-    Syntax: "//resume"
+        Syntax: "//resume"
 
+    Aliases:
+
+        res, r
 ***
 
 - pause
 
-    Syntax: "//pause"
+        Syntax: "//pause"
+
+    Aliases:
+
+        pp
 
 ***
 
@@ -36,17 +55,29 @@
 
     Syntax: "//join"
 
+    Aliases:
+
+        enter, fuckon, waxon, appear
+
 ***
 
 - leave
 
     Syntax: "//leave"
 
+    Aliases:
+
+        fuckoff, waxoff, disappear
+
 ***
 
 - queue
 
     Syntax: "//queue"
+
+    Aliases:
+
+        q
 
 ***
 
@@ -56,16 +87,28 @@
 
     _Note: If this command is used in an announcement channel, it will be published._
 
+    Aliases:
+
+        n/a
+
 ***
 
 - cmds
 
     Syntax: "//cmds [page (optional)]"
 
+    Aliases:
+
+        commands
+
 ***
 
 - aliases
 
     Syntax: "//aliases [page (optional)]"
+
+    Aliases:
+
+        als
 
 ***
