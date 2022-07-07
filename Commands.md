@@ -23,7 +23,7 @@
 
 - nowplaying
 
-        Syntax: "//skip"
+        Syntax: "//nowplaying"
 
     Aliases:
 
